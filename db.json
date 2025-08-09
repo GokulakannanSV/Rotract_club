@@ -1,0 +1,93 @@
+{
+  "counters": [
+    {
+      "id": "1",
+      "members": 1445,
+      "projects": 49,
+      "years": 13
+    }
+  ],
+  "members": [
+    {
+      "name": "Monk",
+      "position": "Secretary",
+      "imageUrl": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754396561/jceleyvyadmh3pt7s1vl.jpg",
+      "id": "e2be"
+    },
+    {
+      "id": "e7f4",
+      "name": "Monk",
+      "position": "President",
+      "imageUrl": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754548577/TeamMembers/snjmdoakr3netk5xcvxj.jpg"
+    },
+    {
+      "id": "053a",
+      "name": "Monk",
+      "position": "Immediate President",
+      "imageUrl": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754551662/TeamMembers/nawysoa8fzv2lnppijgs.jpg"
+    },
+    {
+      "id": "1d59",
+      "name": "John Doe",
+      "position": "Immediate President",
+      "imageUrl": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754556033/TeamMembers/xjvwmd16cbjtcq433yd6.jpg"
+    },
+    {
+      "id": "23e8",
+      "name": "Monk",
+      "position": "Club Mentor",
+      "imageUrl": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754556055/TeamMembers/idebfovhnj5cgel9uxbd.jpg"
+    },
+    {
+      "id": "373d",
+      "name": "dhanusf",
+      "position": "President",
+      "imageUrl": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754557811/TeamMembers/amglztaisvvtv7lrh4rc.jpg"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Flick zest",
+      "date": "2025-08-14",
+      "description": "We organize various community service initiatives including cleanliness drives, tree plantatio.",
+      "photo": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754557688/zzceqwgx0y2pqohbal13.jpg",
+      "id": "32db"
+    },
+    {
+      "id": "7b00",
+      "title": "Flick Crew",
+      "date": "2025-08-01",
+      "description": "is important because it acts as the target for your JavaScript to append the dynamically created activity cards.",
+      "photo": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754564539/qgxwu9op8tc0yrjkj02r.jpg"
+    },
+    {
+      "id": "be98",
+      "title": "Flick Crew",
+      "date": "2025-08-01",
+      "description": "is important because it acts as the target for your JavaScript to append the dynamically created activity cards.",
+      "photo": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754564539/cmn6qdvpdhirl8sqanrq.jpg"
+    },
+    {
+      "id": "112f",
+      "title": "Flick Crew",
+      "date": "2025-08-01",
+      "description": "is important because it acts as the target for your JavaScript to append the dynamically created activity cards.",
+      "photo": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754564540/yn2xhc8hxzthdyvem7yr.jpg"
+    },
+    {
+      "id": "c216",
+      "title": "Flick Crew",
+      "date": "2025-08-01",
+      "description": "is important because it acts as the target for your JavaScript to append the dynamically created activity cards.",
+      "photo": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754564540/vf3xrdh7inzicoa5cuob.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Eye Camp ",
+      "category": "The Eye and Dental Camp reflected a commitment to community health through early diagnosis and professional care.",
+      "photo": "https://res.cloudinary.com/dq7bye7ve/image/upload/v1754561467/lmq1kgptowpwjxkkdkwd.png",
+      "id": "fe02"
+    }
+  ]
+}
